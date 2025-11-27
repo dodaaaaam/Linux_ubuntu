@@ -1,1 +1,0 @@
-cmd_/home/dodam/assignments/test_and_set_module.ko := ld -r -m elf_x86_64  -z max-page-size=0x200000 -z noexecstack   --build-id  -T ./scripts/module-common.lds -o /home/dodam/assignments/test_and_set_module.ko /home/dodam/assignments/test_and_set_module.o /home/dodam/assignments/test_and_set_module.mod.o;  true

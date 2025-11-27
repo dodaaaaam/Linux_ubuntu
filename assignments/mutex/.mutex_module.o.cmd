@@ -1,1 +1,0 @@
-cmd_/home/dodam/assignments/mutex/mutex_module.o := ld -m elf_x86_64  -z max-page-size=0x200000 -z noexecstack     -r -o /home/dodam/assignments/mutex/mutex_module.o /home/dodam/assignments/mutex/mutex_main.o /home/dodam/assignments/mutex/linked_list_impl_mutex.o /home/dodam/assignments/mutex/calclock.o
