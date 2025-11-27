@@ -1,0 +1,1 @@
+cmd_/home/dodam/assignments/spinlock/spinlock_module.o := ld -m elf_x86_64  -z max-page-size=0x200000 -z noexecstack     -r -o /home/dodam/assignments/spinlock/spinlock_module.o /home/dodam/assignments/spinlock/spinlock_main.o /home/dodam/assignments/spinlock/linked_list_impl_spinlock.o /home/dodam/assignments/spinlock/calclock.o

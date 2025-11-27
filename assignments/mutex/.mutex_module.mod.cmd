@@ -1,0 +1,1 @@
+cmd_/home/dodam/assignments/mutex/mutex_module.mod := { echo  /home/dodam/assignments/mutex/mutex_main.o /home/dodam/assignments/mutex/linked_list_impl_mutex.o /home/dodam/assignments/mutex/calclock.o;  echo; } > /home/dodam/assignments/mutex/mutex_module.mod
